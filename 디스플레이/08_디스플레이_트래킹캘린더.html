@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr"><head><title>08_디스플레이_트래킹캘린더</title><meta charset="utf-8"/><link rel="preload" href="../index-e0c0c23c.css" as="style"/><link rel="preload" href="../prescript-2bfc6315.js" as="script"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans KR:wght@400;700&amp;family=Noto Sans KR:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="산업의 이해 — 섹터 백과"/><meta property="og:title" content="08_디스플레이_트래킹캘린더"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="08_디스플레이_트래킹캘린더"/><meta name="twitter:description" content="디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나 원천 한계 선별 리포트 대부분이 2026년분(건수 → 07 노트 원천 한계) → 2025년 일정은 하반기(7~12월)만 얇게 잡힘 8.6세대 팹 일정은 신한 섹터 리포트(2026-02-26) p.83 표 1건에 의존 → 같은 리포트 안에서도 본문·표가 엇갈리는 칸은 ⚠ 세트 출시일은 하우스 추정(«9월 출시 예정» 등) → 실제 발표일 원문은 없음."/><meta property="og:description" content="디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나 원천 한계 선별 리포트 대부분이 2026년분(건수 → 07 노트 원천 한계) → 2025년 일정은 하반기(7~12월)만 얇게 잡힘 8.6세대 팹 일정은 신한 섹터 리포트(2026-02-26) p.83 표 1건에 의존 → 같은 리포트 안에서도 본문·표가 엇갈리는 칸은 ⚠ 세트 출시일은 하우스 추정(«9월 출시 예정» 등) → 실제 발표일 원문은 없음."/><meta property="og:image:alt" content="디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나 원천 한계 선별 리포트 대부분이 2026년분(건수 → 07 노트 원천 한계) → 2025년 일정은 하반기(7~12월)만 얇게 잡힘 8.6세대 팹 일정은 신한 섹터 리포트(2026-02-26) p.83 표 1건에 의존 → 같은 리포트 안에서도 본문·표가 엇갈리는 칸은 ⚠ 세트 출시일은 하우스 추정(«9월 출시 예정» 등) → 실제 발표일 원문은 없음."/><meta property="og:image" content="https://chanveler.github.io/industry-notes/static/og-image.png"/><meta property="og:image:url" content="https://chanveler.github.io/industry-notes/static/og-image.png"/><meta name="twitter:image" content="https://chanveler.github.io/industry-notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="chanveler.github.io/industry-notes"/><meta property="og:url" content="https://chanveler.github.io/industry-notes/디스플레이/08_디스플레이_트래킹캘린더"/><meta property="twitter:url" content="https://chanveler.github.io/industry-notes/디스플레이/08_디스플레이_트래킹캘린더"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나 원천 한계 선별 리포트 대부분이 2026년분(건수 → 07 노트 원천 한계) → 2025년 일정은 하반기(7~12월)만 얇게 잡힘 8.6세대 팹 일정은 신한 섹터 리포트(2026-02-26) p.83 표 1건에 의존 → 같은 리포트 안에서도 본문·표가 엇갈리는 칸은 ⚠ 세트 출시일은 하우스 추정(«9월 출시 예정» 등) → 실제 발표일 원문은 없음."/><meta name="generator" content="Quartz"/><link href="../index-e0c0c23c.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-735924e0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-589c1cea.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-bbc3f7c0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-2911f5d1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-e427079e.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-53b25b2b.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-c93c6a44.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-8a06014f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-77d6a441.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-6ee21cee.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-b43df3ac.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-34bdfded.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-9406c2cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-642859cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-4abc06bd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-274a3dfe.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-94cb6c84.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-02d2a92c.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-7262b5a7.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-a5c806d2.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-0be4fa7f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-d2eefd3a.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-89d3cd78.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-c59b0295.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-68151ba9.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript-2bfc6315.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).catch(e => { console.warn("[Quartz] Could not load ../static/contentIndex.json (" + e.message + "); is configuration.contentIndex disabled?"); return {} });window.quartzStaticUrl = new URL("../static/", location.href).href</script><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto%20Sans%20KR%3Aital%2Cwght%400%2C400%3B0%2C600%3B0%2C700%3B1%2C400%3B1%2C600%3B1%2C700&amp;family=IBM%20Plex%20Mono%3Awght%40400%3B600&amp;display=swap"/></head><body data-slug="디스플레이/08_디스플레이_트래킹캘린더" data-basepath="/industry-notes"><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar" data-sidebar-mode="fit"><h2 class="page-title" data-quartz-plugin="page-title" data-quartz-component="PageTitle"><a href="..">산업의 이해 — 섹터 백과</a></h2><div class="mobile-only"><div class="spacer" data-quartz-plugin="spacer" data-quartz-component="Spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search" data-quartz-plugin="search" data-quartz-component="Search"><button class="search-button" aria-label="검색" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>검색</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="검색어를 입력하세요" placeholder="검색어를 입력하세요"/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="다크 모드" data-quartz-plugin="darkmode" data-quartz-component="Darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="다크 모드"><title>다크 모드</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="라이트 모드"><title>라이트 모드</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="리더 모드" data-quartz-plugin="reader-mode" data-quartz-component="ReaderMode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="리더 모드"><title>리더 모드</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let sa=(a.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;)).filter((s,i,arr)=>!(s===\&quot;index\&quot;&amp;&amp;i===arr.length-1)),sb=(b.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;)).filter((s,i,arr)=>!(s===\&quot;index\&quot;&amp;&amp;i===arr.length-1));if(sa.length===1&amp;&amp;sb.length===1){let za=!a.isFolder&amp;&amp;/^00_/.test(sa[0])?0:1,zb=!b.isFolder&amp;&amp;/^00_/.test(sb[0])?0:1;if(za!==zb)return za-zb}if(sa.length===2&amp;&amp;sb.length===2){let ORD=[\&quot;\\uC124\\uBA85\\uC11C\&quot;,\&quot;\\uC9C0\\uD45C\\uD310\&quot;,\&quot;\\uBC38\\uB958\&quot;,\&quot;\\uAD6D\\uB0B4\\uAE30\\uC5C5\&quot;,\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;\\uB378\\uD0C0\&quot;],ka=a.isFolder||a.isVirtual?Math.max(ORD.indexOf(String(a.slugSegment||sa[sa.length-1]||\&quot;\&quot;).normalize(\&quot;NFC\&quot;)),ORD.indexOf(String(a.displayName||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;))):-2,kb=b.isFolder||b.isVirtual?Math.max(ORD.indexOf(String(b.slugSegment||sb[sb.length-1]||\&quot;\&quot;).normalize(\&quot;NFC\&quot;)),ORD.indexOf(String(b.displayName||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;))):-2,ra=!a.isFolder&amp;&amp;/^00_/.test(sa[sa.length-1])?0:ka>=0?1+ka:ka===-1?20:30,rb=!b.isFolder&amp;&amp;/^00_/.test(sb[sb.length-1])?0:kb>=0?1+kb:kb===-1?20:30;if(ra!==rb)return ra-rb}let ia=sa.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;),ib=sb.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;);if(ia>=0&amp;&amp;ia&lt;sa.length-1&amp;&amp;ib>=0&amp;&amp;ib&lt;sb.length-1){let ka=a.isFolder?Math.min(999,...(a.children||[]).map(c=>parseInt(c.slugSegment,10)).filter(x=>!isNaN(x))):parseInt(sa[sa.length-1],10),kb=b.isFolder?Math.min(999,...(b.children||[]).map(c=>parseInt(c.slugSegment,10)).filter(x=>!isNaN(x))):parseInt(sb[sb.length-1],10);if(!isNaN(ka)&amp;&amp;!isNaN(kb)&amp;&amp;ka!==kb)return ka-kb}return!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?(a.displayName||\&quot;\&quot;).localeCompare(b.displayName||\&quot;\&quot;,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>{let W=typeof window&lt;\&quot;u\&quot;?window:null,VF=\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;;W&amp;&amp;!W.__exNav&amp;&amp;(W.__exNav={titles:{},busy:!1},W.__exNav.fix=()=>{let base=document.body&amp;&amp;document.body.dataset&amp;&amp;document.body.dataset.basepath||\&quot;\&quot;;document.querySelectorAll('.explorer-content .folder-container[data-folderpath$=\&quot;/'+VF+'/index\&quot;]').forEach(c=>{let a=c.querySelector(\&quot;.folder-button\&quot;);a&amp;&amp;a.hasAttribute(\&quot;href\&quot;)&amp;&amp;(a.removeAttribute(\&quot;href\&quot;),a.setAttribute(\&quot;role\&quot;,\&quot;button\&quot;));let outer=c.nextElementSibling,on=!!(outer&amp;&amp;outer.querySelector(\&quot;a.active\&quot;));on!==c.classList.contains(\&quot;vf-current\&quot;)&amp;&amp;c.classList.toggle(\&quot;vf-current\&quot;,on),c.dataset.vfSeen||(c.dataset.vfSeen=\&quot;1\&quot;,on&amp;&amp;outer&amp;&amp;outer.classList.add(\&quot;open\&quot;))}),document.querySelectorAll(\&quot;.explorer-content a.nav-file-title:not([title])\&quot;).forEach(a=>{let h2=String(a.getAttribute(\&quot;href\&quot;)||\&quot;\&quot;);base&amp;&amp;h2.indexOf(base)===0&amp;&amp;(h2=h2.slice(base.length)),h2=h2.replace(/^\\/+/,\&quot;\&quot;);let t=W.__exNav.titles[h2]||W.__exNav.titles[h2.normalize(\&quot;NFC\&quot;)]||a.textContent||\&quot;\&quot;;/^\\d+_/.test(t)&amp;&amp;(t=t.replace(/_/g,\&quot; \&quot;)),a.setAttribute(\&quot;title\&quot;,t)})},document.addEventListener(\&quot;click\&quot;,ev=>{let t=ev.target;if(!t||!t.closest)return;let c=t.closest('.folder-container[data-folderpath$=\&quot;/'+VF+'/index\&quot;]');if(!c||t.closest(\&quot;svg\&quot;))return;ev.preventDefault(),ev.stopPropagation();let outer=c.nextElementSibling;if(!outer)return;outer.classList.toggle(\&quot;open\&quot;);let collapsed=!outer.classList.contains(\&quot;open\&quot;),p=c.dataset.folderpath,arr=[];try{arr=JSON.parse(localStorage.getItem(\&quot;fileTree\&quot;)||\&quot;[]\&quot;)}catch{arr=[]}let i2=arr.findIndex(x=>x.path===p);i2>=0?arr[i2].collapsed=collapsed:arr.push({path:p,collapsed}),localStorage.setItem(\&quot;fileTree\&quot;,JSON.stringify(arr))},!0),new MutationObserver(()=>{W.__exNav.busy||(W.__exNav.busy=!0,setTimeout(()=>{W.__exNav.busy=!1,W.__exNav.fix()},0))}).observe(document.documentElement,{childList:!0,subtree:!0}),setTimeout(()=>W.__exNav.fix(),0)),W&amp;&amp;node.data&amp;&amp;node.data.slug&amp;&amp;node.data.title&amp;&amp;(W.__exNav.titles[node.data.slug]=String(node.data.title));let seg=(node.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;));if(node.isFolder&amp;&amp;seg.length===1&amp;&amp;!node.isVirtual){let kids=node.children||[],pick=kids.filter(c=>!c.isFolder&amp;&amp;c.data&amp;&amp;/^\\d\\d_/.test(String(c.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).split(\&quot;/\&quot;).pop()||\&quot;\&quot;)&amp;&amp;!/^00_/.test(String(c.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).split(\&quot;/\&quot;).pop()||\&quot;\&quot;));if(pick.length>0){let C=node.constructor,vf=new C((node.slugSegments||[]).concat([VF]),null);vf.isFolder=!0,vf.isVirtual=!0,vf.displayName=\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,vf.children=pick,node.children=kids.filter(c=>pick.indexOf(c)&lt;0).concat([vf])}return}let i=seg.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;);if(i>=0&amp;&amp;i&lt;seg.length-1){if(node.isFolder){let kid=(node.children||[]).find(c=>c.data&amp;&amp;c.data.filePath),nm2=kid?String(kid.data.filePath).split(\&quot;/\&quot;)[seg.length-1]:\&quot;\&quot;;nm2&amp;&amp;(node.displayName=nm2);return}let m=/^(\\d+)_/.exec(seg[seg.length-1]);if(!m)return;let t=String(node.data&amp;&amp;node.data.title||\&quot;\&quot;);node.displayName=m[1]+\&quot; \&quot;+t.split(\&quot; \\u2014 \&quot;)[0];return}if(node.isFolder||!node.data)return;let ps=String(node.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(/\\.md$/,\&quot;\&quot;).split(\&quot;/\&quot;);if(ps.length&lt;2){let r0=/^00_(.*)$/.exec(ps[0]||\&quot;\&quot;);r0&amp;&amp;(node.displayName=\&quot;00 \&quot;+r0[1].replace(/_/g,\&quot; \&quot;));return}let sec=ps[0],nm=ps[ps.length-1];if(nm===\&quot;index\&quot;)return;let mm=/^(\\d+)_(.*)$/.exec(nm),num=mm?mm[1]:\&quot;\&quot;,body=mm?mm[2]:nm,KEEP=[\&quot;\\uBBF8\\uC6A9\\uC758\\uB8CC\&quot;];num===\&quot;00\&quot;&amp;&amp;/(^|_)index$/i.test(body)?body=sec+\&quot; \\uC2DC\\uC791\&quot;:(body.indexOf(sec+\&quot;_\&quot;)===0&amp;&amp;body.length>sec.length+1?body=body.slice(sec.length+1):body.indexOf(sec)===0&amp;&amp;body.length>sec.length&amp;&amp;KEEP.indexOf(body.split(\&quot;_\&quot;)[0])&lt;0&amp;&amp;(body=body.slice(sec.length)),body.length>sec.length+1&amp;&amp;body.slice(-(sec.length+1))===\&quot;_\&quot;+sec&amp;&amp;(body=body.slice(0,-(sec.length+1)))),node.displayName=((num?num+\&quot; \&quot;:\&quot;\&quot;)+body.replace(/_/g,\&quot; \&quot;)).trim()}&quot;}" data-quartz-plugin="explorer" data-quartz-component="Explorer"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-219" aria-label="탐색기"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>탐색기</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-219" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs" data-quartz-plugin="breadcrumbs" data-quartz-component="Breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../디스플레이/">15. 디스플레이</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>08_디스플레이_트래킹캘린더</a></div></nav><h1 class="article-title" data-quartz-plugin="article-title" data-quartz-component="ArticleTitle">08_디스플레이_트래킹캘린더</h1><p show-comma="true" class="content-meta" data-quartz-plugin="content-meta" data-quartz-component="ContentMeta"><time datetime="2025-12-31T15:00:00.000Z">2026년 1월 01일</time><span>27 min read</span></p></div></div><article class="popover-hint" data-quartz-plugin="content-page" data-quartz-component="ContentPage"><div class="markdown-preview-view markdown-rendered"><h1 id="디스플레이-트래킹-캘린더-2025년--2030년-무엇을-언제-확인하나">디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#디스플레이-트래킹-캘린더-2025년--2030년-무엇을-언제-확인하나" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout warning" data-callout="warning"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>원천 한계</p></div></div><div class="callout-content">
+<ul>
+<li>선별 리포트 대부분이 2026년분(건수 → 07 노트 원천 한계) → 2025년 일정은 하반기(7~12월)만 얇게 잡힘</li>
+<li><span class="gl" tabindex="0" data-gl="IT OLED 전용 신규 원장">8.6세대</span> 팹 일정은 신한 섹터 리포트(2026-02-26) p.83 표 1건에 의존 → 같은 리포트 안에서도 본문·표가 엇갈리는 칸은 ⚠</li>
+<li id="08-limits">세트 출시일은 하우스 추정(«9월 출시 예정» 등) → 실제 발표일 원문은 없음. 실적 발표일은 리포트 발간일로 역산<br/></li>
+</ul>
+</div></blockquote>
+<h2 id="한눈에-보기">한눈에 보기<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#한눈에-보기" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout abstract" data-callout="abstract"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>결론</p></div></div><div class="callout-content">
+<ul>
+<li>다음 6개월 판정 순서 = <strong>중국 <span class="gl" tabindex="0" data-gl="IT OLED 전용 신규 원장">8.6세대</span> 첫 양산(2026-12) → LGD 2027 <span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span>(2027-01 말) → <span class="gl" tabindex="0" data-gl="가격을 낮춘 하위 모델">보급형</span> 아이폰·<span class="gl" tabindex="0" data-gl="접히지 않는 일반 막대형 폰">바 타입</span> <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span>(1H27) → 중국 8.6세대 2단계(2027-03)</strong> → 공급(8.6세대)과 투자 일정이 앞에, 수요(<span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 2<span class="gl" tabindex="0" data-gl="원장 크기 등급">세대</span>) 일정이 뒤에 몰림</li>
+<li>판가·물량은 분기 콜(1·4·7·10월 하순)의 «다음 분기 면적·<span class="gl" tabindex="0" data-gl="대당 평균 판매 단가 (Average Selling Price)">ASP</span> <span class="gl" tabindex="0" data-gl="회사가 콜에서 낸 다음 분기 전망">가이던스</span>» 한 줄로 가장 빨리 확인됨</li>
+<li id="08-summary"><mark class="text-highlight">2027년 상반기는 «<span class="gl" tabindex="0" data-gl="고급형 하반기 · 보급형 상반기 출시">출시 이원화</span>로 비수기가 사라지나»를 처음 판정하는 반기</mark> → 1Q27 실적(2027-04)이 시험대<br/></li>
+</ul>
+</div></blockquote>
+<h2 id="읽는-법관련-노트">읽는 법·관련 노트<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#읽는-법관련-노트" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<details><summary>읽는 법</summary>
+<ul>
+<li>날짜는 <code>연도-월-일</code>, 불분명하면 <code>분기(1Q27)</code>·<code>반기(1H27)</code></li>
+<li>지난 이벤트는 «(결과 확인)» 표로 연도 맨 앞에 둠. 2026년은 «지난 일정»과 «남은 일정»으로 나눔(기준일 2026-11-19)</li>
+<li>같은 일정을 하우스마다 다르게 적은 경우 하단 「하우스마다 일정이 갈리는 항목」에 모음</li>
+<li>원문에 날짜가 없는 반복 행사는 ⚠ 표시, 전년 패턴을 그대로 날짜로 박지 않음</li>
+<li>회사명은 «어떤 팹·기기가 언제 움직이나»를 보여주는 사례로만 씀</li>
+<li>일정표는 연도를 맨 위 행, 분기를 둘째 행으로 둔 표(gantt 쓰지 않음)</li>
+</ul>
+</details>
+<ul>
+<li><strong>관련 노트</strong>: 세트·<span class="gl" tabindex="0" data-gl="메모리 등 칩값 급등 → 세트 원가↑">칩플레이션</span>은 <a href="../디스플레이/02_디스플레이_수요와전방" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">02_디스플레이_수요와전방</a>, 기술·중국은 <a href="../디스플레이/03_디스플레이_패널과기술" class="internal internal-link alias" data-slug="디스플레이/03_디스플레이_패널과기술">03_디스플레이_패널과기술</a>, <span class="gl" tabindex="0" data-gl="IT OLED 전용 신규 원장">8.6세대</span>·<span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span>는 <a href="../디스플레이/04_디스플레이_장비와증설" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">04_디스플레이_장비와증설</a>, <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span>·소재는 <a href="../디스플레이/05_디스플레이_부품소재" class="internal internal-link alias" data-slug="디스플레이/05_디스플레이_부품소재">05_디스플레이_부품소재</a>, 시나리오는 <a href="../디스플레이/06_디스플레이_시장규모모델" class="internal internal-link alias" data-slug="디스플레이/06_디스플레이_시장규모모델">06_디스플레이_시장규모모델</a></li>
+<li>하우스 의견 변화는 <a href="../디스플레이/07_디스플레이_하우스시각_변경이력" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">07_디스플레이_하우스시각_변경이력</a>, 낯선 단어는 <a href="../디스플레이/01_디스플레이_용어집" class="internal internal-link alias" data-slug="디스플레이/01_디스플레이_용어집">01_디스플레이_용어집</a>, 전체 지도는 <a href="../디스플레이/00_디스플레이_index" class="internal internal-link alias" data-slug="디스플레이/00_디스플레이_index">00_디스플레이_index</a></li>
+</ul>
+<hr/>
+<h2 id="반복-일정-주기를-먼저-외워-둘-것">반복 일정: 주기를 먼저 외워 둘 것<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#반복-일정-주기를-먼저-외워-둘-것" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout abstract" data-callout="abstract"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>원가·수요는 월간(메모리 가격·환율), 판가·물량은 분기(패널사 콜 가이던스), 신기술 채택은 연 1회(1월 CES → 1~3월 갤럭시 S → 7월 폴더블 → 9월 아이폰)로 확인</p></div></div><div class="callout-content">
+<p id="08-recurring-sum"></p>
+</div></blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-recurring"><thead><tr><th>주기</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>매월</td><td>메모리 계약가</td><td><span class="gl" tabindex="0" data-gl="메모리 등 칩값 급등 → 세트 원가↑">칩플레이션</span> 강도</td><td>상승 둔화</td><td>추가 급등</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>매월 <mark>🆕 신규 11/28</mark></td><td>글로벌 패널 <span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span></td><td>월간 가동률</td><td>80%대 회복</td><td>70%대 지속</td><td><small>(Trendforce, 키움 2026-11-26)</small></td></tr><tr><td>매월·분기</td><td>원/달러 평균</td><td><span class="gl" tabindex="0" data-gl="원/달러 10원당 이익 변화">환율 민감도</span></td><td>원화 약세(1,350원대 이상)</td><td>원화 강세(1,300원대)</td><td><small>(IBK, 2026-10-13; 기준값 06 모델)</small></td></tr><tr><td>분기(1·4·7·10월 하순)</td><td>LGD 실적 콜</td><td>면적·<span class="gl" tabindex="0" data-gl="대당 평균 판매 단가 (Average Selling Price)">ASP</span> <span class="gl" tabindex="0" data-gl="회사가 콜에서 낸 다음 분기 전망">가이던스</span>·<span class="gl" tabindex="0" data-gl="패널 매출 ÷ 출하 면적($/㎡)">면적당 판가</span></td><td>가이던스 상향·판가 3Q25급(+29%) 반등</td><td>ASP 역성장·판가 3Q26급(+16%) 이하</td><td><small>(메리츠 10-22 · 신한 2026-10-23)</small></td></tr><tr><td>매 분기</td><td><span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> 모니터 출하</td><td>연간 성장률</td><td>+60% 전망 유지</td><td>가격 인상 역풍</td><td><small>(현대차, 2026-01-29)</small></td></tr><tr><td>분기(2·5·8·11월)</td><td>덕산네오룩스 실적</td><td>소재 = 패널 가동률</td><td>컨센 상회</td><td>물량 조정 언급</td><td><small>(신한, 2026-08-13)</small></td></tr><tr><td>매 콜</td><td>패널사 <span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span> 가이던스</td><td>2조대 vs 3조대</td><td>증설 언급</td><td>2조 이하</td><td><small>(메리츠, 2026-07-22)</small></td></tr><tr><td>매년 1월</td><td>CES</td><td>신규 응용처</td><td>로봇·차량 채택</td><td>—</td><td><small>(DB, 2026-01-19)</small></td></tr><tr><td>매년 1~3월 ⚠</td><td>갤럭시 S 공개</td><td><span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span>·<span class="gl" tabindex="0" data-gl="고이동도 산화물을 더한 LTPO (Low-Temperature Polycrystalline Oxide · High Mobility Oxide)">LTPO+</span> 범위</td><td><span class="gl" tabindex="0" data-gl="접히지 않는 일반 막대형 폰">바 타입</span> 확대</td><td>최상위 1종만</td><td><small>(iM, 2026-03-09)</small></td></tr><tr><td>매년 7월</td><td>갤럭시 Z 폴드·플립</td><td>국내 사전판매</td><td>전작 대비 증가</td><td>감소</td><td><small>(신한 02-26 · 08-13)</small></td></tr><tr><td>매년 9월</td><td>아이폰 신모델</td><td>패널 공급사 배분</td><td>한국 2사 독점</td><td>中 진입</td><td><small>(iM, 2026-05-13)</small></td></tr><tr><td>매년 상반기(2027~)</td><td><span class="gl" tabindex="0" data-gl="가격을 낮춘 하위 모델">보급형</span> 아이폰</td><td>상반기 가동률</td><td>1H 흑자 유지</td><td>생산 조정</td><td><small>(대신, 2026-04-08)</small></td></tr></tbody></table></div>
+<p></p>
+<p id="08-call-note"><small>LGD 콜·덕산네오룩스 실적의 실제 날짜는 아래 2026년 «지난 일정» 표(발표일은 리포트 발간일 역산). 갤럭시 S 공개월은 S26(2026-03) 1건만 원문 → ⚠. 원/달러 1,350원대·1,300원대는 06 모델 Base·Bear 경계. 환율 민감도는 하우스마다 단위가 달라 확인 → <a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-fx-sens" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">민감도 단위 차이</a></small></p>
+<hr/>
+<h2 id="한눈에-보는-일정">한눈에 보는 일정<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#한눈에-보는-일정" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout abstract" data-callout="abstract"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>2026년은 «세트 신기술 + 국내 8.6세대 가동»의 해, 2027년은 «중국 8.6세대 가동 + 국내 투자 재검토 + 폴더블 2세대», 2028년은 «잉크젯·FLiPP 같은 비(非)FMM 공정과 맥북 에어 OLED»</p></div></div><div class="callout-content">
+<p id="08-gantt-sum"></p>
+</div></blockquote>
+<div class="table-container"><table style="border-collapse:collapse;width:100%;table-layout:fixed;"><colgroup><col style="width:92px;"/><col style="width:150px;"/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><th rowspan="2" style="padding:4px 6px;font-size:12px;white-space:nowrap;">업체</th><th rowspan="2" style="padding:4px 6px;font-size:12px;white-space:nowrap;">팹</th><th colspan="4" style="padding:4px 6px;font-size:15px;white-space:nowrap;border-left:3px solid #94a3b8;text-align:center;">2025</th><th colspan="4" style="padding:4px 6px;font-size:15px;white-space:nowrap;border-left:3px solid #94a3b8;text-align:center;">2026</th><th colspan="4" style="padding:4px 6px;font-size:15px;white-space:nowrap;border-left:3px solid #94a3b8;text-align:center;">2027</th><th colspan="4" style="padding:4px 6px;font-size:15px;white-space:nowrap;border-left:3px solid #94a3b8;text-align:center;">2028</th></tr><tr><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;border-left:3px solid #94a3b8;opacity:.7;">1Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">2Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">3Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">4Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;border-left:3px solid #94a3b8;opacity:.7;">1Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">2Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">3Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;background:#f59e0b;color:#111;">지금 4Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;border-left:3px solid #94a3b8;opacity:.7;">1Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">2Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">3Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">4Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;border-left:3px solid #94a3b8;opacity:.7;">1Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">2Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">3Q</th><th style="padding:4px 6px;font-size:12px;white-space:nowrap;text-align:center;opacity:.7;">4Q</th></tr><tr><td rowspan="3" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;">세트</td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;">애플 스마트폰</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="아이폰17 · 패널 승인 지연→4Q 이연">아이폰17 · 패널 승인 지연→4Q 이연</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="18 Pro · 첫 폴더블">◆ 18 Pro · 첫 <span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="18 일반·Air2·18e">18 일반·Air2·18e</td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-radius:4px;line-height:1.25;" title="폴더블 2세대">폴더블 2<span class="gl" tabindex="0" data-gl="원장 크기 등급">세대</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);vertical-align:middle;">삼성 <span class="gl" tabindex="0" data-gl="제조사 최상위 모델">플래그십</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="Z폴드7">◆ Z폴드7</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="S26U CoE">◆ S26U <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="Z폴드8">◆ Z폴드8</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);vertical-align:middle;">애플 <span class="gl" tabindex="0" data-gl="태블릿·노트북·모니터용 OLED (Information Technology · Organic Light-Emitting Diode)">IT OLED</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-radius:4px;line-height:1.25;" title="아이패드 미니·맥북 프로 OLED">아이패드 미니·맥북 프로 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span></td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="아이패드 프로·에어 CoE">아이패드 프로·에어 CoE</td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="맥북 에어·아이패드 폴더블">맥북 에어·아이패드 폴더블</td></tr><tr><td rowspan="4" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;"><span class="gl" tabindex="0" data-gl="IT OLED 전용 신규 원장">8.6세대</span></td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;">SDC A6 15K</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="P1 양산(표)">◆ P1 양산(표)</td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="7.5K 가동">7.5K 가동</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="P2 양산">◆ P2 양산</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);vertical-align:middle;">BOE B16 32K</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td colspan="3" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="P1·P2 장비 반입">P1·P2 <span class="gl" tabindex="0" data-gl="팹에 장비를 들여놓는 단계">장비 반입</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="P1 양산(표)">◆ P1 양산(표)</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="P2 양산">◆ P2 양산</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);vertical-align:middle;">Visionox V5</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="장비 반입">장비 반입</td><td colspan="5" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-radius:4px;line-height:1.25;" title="ViP 구축·램프"><span class="gl" tabindex="0" data-gl="전면 증착 후 사진 식각으로 화소 형성">ViP</span> 구축·램프</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="양산">◆ 양산</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);vertical-align:middle;">CSOT T8</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#5b21b6;color:#fff;font-weight:600;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="P1 발주">P1 발주</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#5b21b6;color:#fff;font-weight:600;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="반입">반입</td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-radius:4px;line-height:1.25;" title="잉크젯 구축"><span class="gl" tabindex="0" data-gl="유기물 용액을 프린터처럼 찍음 (Inkjet Printing)">잉크젯</span> 구축</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:1px solid rgba(148,163,184,.25);background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="양산">◆ 양산</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:1px solid rgba(148,163,184,.25);"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;">LGD</td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;">투자·구조</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="투자 공시·희망퇴직">◆ 투자 공시·희망퇴직</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="FLiPP 공개">◆ <span class="gl" tabindex="0" data-gl="금속 마스크 없이 RGB를 패터닝">FLiPP</span> 공개</td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="CAPEX·증설 재검토"><span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span>·증설 재검토</td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="FLiPP 도입 예상">FLiPP 도입 예상</td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;">소재</td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;">CoE·<span class="gl" tabindex="0" data-gl="빛을 흡수하는 검은 격벽, CoE 필수 (Pixel Define Layer)">Black PDL</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="폴드7·플립7 전량">폴드7·플립7 전량</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="첫 바 타입">◆ 첫 <span class="gl" tabindex="0" data-gl="접히지 않는 일반 막대형 폰">바 타입</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="폴더블 아이폰·맥북">폴더블 아이폰·맥북</td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="바 타입 아이폰 검토">바 타입 아이폰 검토</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;">거시</td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;"><span class="gl" tabindex="0" data-gl="메모리 등 칩값 급등 → 세트 원가↑">칩플레이션</span>·환율</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#a78bfa;color:#1e1b4b;font-weight:700;border-radius:4px;line-height:1.25;" title="애플 IT 세트 인상">◆ 애플 IT 세트 인상</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="환율 급락">환율 급락</td><td colspan="1" style="padding:4px 6px;font-size:11px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-radius:4px;line-height:1.25;" title="재고조정"><span class="gl" tabindex="0" data-gl="쌓인 재고를 줄이려 주문을 줄임">재고조정</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td></tr><tr><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;font-weight:700;border-top:2px solid #64748b;vertical-align:middle;">대형 OLED</td><td rowspan="1" style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;vertical-align:middle;">TV·모니터</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td colspan="2" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:#5b21b6;color:#fff;font-weight:600;border-radius:4px;line-height:1.25;" title="월드컵 풀인">월드컵 <span class="gl" tabindex="0" data-gl="가격 인상·행사 전에 미리 사들임">풀인</span></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td colspan="4" style="padding:4px 6px;font-size:12px;white-space:normal;border-top:2px solid #64748b;background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;border-left:3px solid #94a3b8;border-radius:4px;line-height:1.25;" title="45K 유휴라인 재가동?">45K 유휴라인 재가동?</td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;border-left:3px solid #94a3b8;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td><td style="padding:4px 6px;font-size:12px;white-space:nowrap;border-top:2px solid #64748b;"></td></tr></tbody></table></div>
+<p style="font-size:12px;margin-top:6px;"><span style="background:#5b21b6;color:#fff;font-weight:600;padding:2px 8px;border-radius:4px;">진행·확정</span>   <span style="background:#a78bfa;color:#1e1b4b;font-weight:700;padding:2px 8px;border-radius:4px;">◆ 가동 개시·핵심 마일스톤</span>   <span style="background:rgba(139,92,246,0.14);color:inherit;border:1px dashed #8b5cf6;padding:2px 8px;border-radius:4px;">계획 구간</span>   | 주황 = 지금(2026 4Q) | 굵은 세로선 = 연도 경계</p>
+^08-gantt
+<p id="08-gantt-src"><small>자료: 신한(2026-02-26) p.50·p.83, 대신(04-08), iM(03-09·05-13), KIRS(03-13), 메리츠(04-23·10-22), 키움(10-26), SK(10-08). B16 = BOE 청두 8.6세대 팹(<a href="../디스플레이/04_디스플레이_장비와증설#04-fab-invest" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">팹별 캐파</a>). A6·B16 1단계의 표·본문 날짜 엇갈림은 아래 「하우스마다 일정이 갈리는 항목」</small></p>
+<hr/>
+<h2 id="-트래킹-포인트-상세-표">⑦ 트래킹 포인트: 상세 표<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#-트래킹-포인트-상세-표" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout abstract" data-callout="abstract"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>지난 일정은 «무엇이 맞았나», 남은 일정은 «무엇이 좋은·나쁜 신호인가»로 읽음</p></div></div></blockquote>
+<h3 id="71-2025년-결과-확인">7.1 2025년 (결과 확인)<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#71-2025년-결과-확인" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-2025"><thead><tr><th>날짜</th><th>이벤트</th><th>결과</th><th>의미</th><th>출처</th></tr></thead><tbody><tr><td>2025-05·11</td><td>中 B16 P1·P2 <span class="gl" tabindex="0" data-gl="팹에 장비를 들여놓는 단계">장비 반입</span></td><td>일정 약 5개월 앞당김</td><td>中 8.6G 선두</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2025-07</td><td>삼성 폴드7·플립7 출시</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-fold-presale" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">국내 사전판매 증가</a></td><td>북타입 흐름</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2025</td><td>폴드7·플립7 전량 <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span></td><td>Z플립 첫 탑재</td><td><span class="gl" tabindex="0" data-gl="빛을 흡수하는 검은 격벽, CoE 필수 (Pixel Define Layer)">Black PDL</span> 기반</td><td><small>(KIRS, 2026-03-13)</small></td></tr><tr><td>2025-09</td><td>中 T8 8.6G 투자</td><td><a href="../디스플레이/04_디스플레이_장비와증설#04-fab-invest" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">투자액·캐파</a></td><td><span class="gl" tabindex="0" data-gl="유기물 용액을 프린터처럼 찍음 (Inkjet Printing)">잉크젯</span> 첫 대형</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2025-3Q</td><td>아이폰17 패널 승인 지연</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-ip17-delay" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">물량 4Q 이연</a></td><td>3Q 소재 하회</td><td><small>(iM 25-11-13 · 현대차 02-12)</small></td></tr><tr><td>2025-3Q</td><td>中 패널사 <span class="gl" tabindex="0" data-gl="LTPS + Oxide, 화면 멈추면 주사율↓ (Low-Temperature Polycrystalline Oxide)">LTPO</span> <span class="gl" tabindex="0" data-gl="투입 대비 양품 비율">수율</span> 실패</td><td>물량 국내 이관</td><td>한국 점유↑</td><td><small>(IBK, 2025-11-24)</small></td></tr><tr><td>2025-10-14</td><td>«<span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 아이폰 지연» 보고서</td><td>부품 승인 6월 불변</td><td>지연설 반박</td><td><small>(iM, 2025-11-13)</small></td></tr><tr><td>2025-11</td><td>덕산네오룩스 3Q25 실적</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-dnl-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 하회</a></td><td>Rigid 부진</td><td><small>(삼성, 2025-11-14)</small></td></tr><tr><td>2025-4Q</td><td>LGD <span class="gl" tabindex="0" data-gl="한 번만 드는 비용(희망퇴직 등)">일회성 비용</span></td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-4q25-detail" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">일회성 비용 범위</a></td><td>체질 개선 비용</td><td><small>(IBK · SK, 2026-01-29)</small></td></tr><tr><td>2025-4Q</td><td>광저우 대형 라인 감가 종료</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-4q25-detail" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">대형 이익률 추정</a></td><td>대형 흑자 전환</td><td><small>(iM, 2026-01-29)</small></td></tr></tbody></table></div>
+<p></p>
+<blockquote class="callout info is-collapsible is-collapsed" data-callout="info" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>자료·설명</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<p><small>2025년 상반기 이전 일정은 원천 없음 ⚠</small></p>
+</div></blockquote>
+<h3 id="72-2026년">7.2 2026년<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#72-2026년" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<h4 id="지난-일정-결과-확인">지난 일정 (결과 확인)<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#지난-일정-결과-확인" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-2026-past"><thead><tr><th>날짜</th><th>이벤트</th><th>결과</th><th>의미</th><th>출처</th></tr></thead><tbody><tr><td>2026-01</td><td>CES 2026</td><td><span class="gl" tabindex="0" data-gl="로봇·휴머노이드 등 몸이 있는 AI">피지컬 AI</span> 테마 부각</td><td>로봇용 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> 기대</td><td><small>(DB 01-19 · 대신 02-19)</small></td></tr><tr><td>2026-01</td><td>中 T8 P1 장비 발주</td><td><span class="gl" tabindex="0" data-gl="유기물 용액을 프린터처럼 찍음 (Inkjet Printing)">잉크젯</span> 라인 착수</td><td>2028 양산 경로</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-01-29</td><td>LGD 4Q25 콜</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-lgd-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 하회</a></td><td>일회성 제외 이익</td><td><small>(키움 · 삼성, 01-29)</small></td></tr><tr><td>2026-02-12</td><td>덕산네오룩스 4Q25 실적</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-dnl-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 하회</a></td><td>성과급 등 일회성</td><td><small>(키움 · iM, 02-12)</small></td></tr><tr><td>2026-1Q</td><td>中 OEM 출하 계획 하향</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-events" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">출하 계획 하향</a></td><td><span class="gl" tabindex="0" data-gl="메모리 등 칩값 급등 → 세트 원가↑">칩플레이션</span> 첫 타격</td><td><small>(iM, 2026-02-12)</small></td></tr><tr><td>2026-03</td><td>갤럭시 S26 울트라</td><td>첫 <span class="gl" tabindex="0" data-gl="접히지 않는 일반 막대형 폰">바 타입</span> <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span></td><td><span class="gl" tabindex="0" data-gl="옆에서 화면이 안 보이게 하는 기능">프라이버시 디스플레이</span></td><td><small>(iM, 2026-03-09)</small></td></tr><tr><td>1H26</td><td>반도체 소재(<span class="gl" tabindex="0" data-gl="감광성 폴리이미드(반도체 소재) (Photosensitive Polyimide)">PSPI</span>) 인증</td><td>⚠ 결과 원문 없음</td><td>소재사 다변화</td><td><small>(삼성 02-13 · KIRS 03-13)</small></td></tr><tr><td>2026-04-22</td><td>OLED 인프라 투자 공시</td><td>세부 비공개</td><td>고객 협의 추정</td><td><small>(메리츠, 2026-04-23)</small></td></tr><tr><td>2026-04-23</td><td>LGD 1Q26 콜</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-lgd-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 부합</a></td><td>비수기 흑자</td><td><small>(대신 · 메리츠, 04-23)</small></td></tr><tr><td>2026-05</td><td>中 V5 <span class="gl" tabindex="0" data-gl="팹에 장비를 들여놓는 단계">장비 반입</span></td><td><span class="gl" tabindex="0" data-gl="전면 증착 후 사진 식각으로 화소 형성">ViP</span> 라인 구축</td><td>2027-11 양산 경로</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-05-12</td><td>덕산네오룩스 1Q26 실적</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-dnl-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">실적 vs 컨센</a></td><td>상회</td><td><small>(신한 · iM, 05-13)</small></td></tr><tr><td>2026-2Q</td><td>국내 A6 8.6G 가동</td><td><a href="../디스플레이/04_디스플레이_장비와증설#04-a6-customer" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">우선 절반 가동</a></td><td>⚠ <span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span> 원문 없음</td><td><small>(신한, 2026-05-13)</small></td></tr><tr><td>2026-2Q</td><td>LGD 희망퇴직</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-events" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">비용 예상 초과</a></td><td>분기 적자</td><td><small>(iM, 2026-07-23)</small></td></tr><tr><td>2026-06</td><td>애플 IT 세트 가격 인상</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-chip-time" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">아이패드·맥북 인상</a></td><td>IT 패널 수요↓</td><td><small>(iM, 2026-09-20)</small></td></tr><tr><td>2026-06~07</td><td>북중미 월드컵</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-wc-pullin" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">TV 패널 풀인</a></td><td><span class="gl" tabindex="0" data-gl="가격 인상·행사 전에 미리 사들임">풀인</span> → 하반기 역기저</td><td><small>(iM 07-23 · 대신 04-23)</small></td></tr><tr><td>2026-07</td><td>갤럭시 Z폴드8 출시</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-fold-presale" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">사전판매 증가</a></td><td><span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 수요 견조</td><td><small>(신한, 2026-08-13)</small></td></tr><tr><td>2026-07-22</td><td>LGD 2Q26 콜</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-lgd-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">분기 적자</a></td><td>상반기 흑자</td><td><small>(메리츠 · SK, 07-22·23)</small></td></tr><tr><td>2026-08-12</td><td>덕산네오룩스 2Q26 실적</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-dnl-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">실적 vs 컨센</a></td><td>소폭 상회</td><td><small>(신한, 2026-08-13)</small></td></tr><tr><td>2026-09</td><td>아이폰18 Pro · 첫 폴더블</td><td>폴더블 패널 SDC 독점</td><td>초기 판매 증가</td><td><small>(iM 05-13 · 신한 10-06)</small></td></tr><tr><td>2026-09</td><td>아이폰18 <span class="gl" tabindex="0" data-gl="고이동도 산화물을 더한 LTPO (Low-Temperature Polycrystalline Oxide · High Mobility Oxide)">LTPO+</span> 적용</td><td>⚠ 적용 여부 원문 없음</td><td>한국 낙수 효과</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-3Q</td><td>원/달러 급락</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-q10-fx" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">분기 평균 하락</a></td><td>3Q 이익 하회</td><td><small>(신한, 2026-10-06)</small></td></tr><tr><td>2026-10-22</td><td>LGD 3Q26 콜</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-lgd-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 근접</a></td><td><span class="gl" tabindex="0" data-gl="금속 마스크 없이 RGB를 패터닝">FLiPP</span> 공개</td><td><small>(메리츠 · 신한, 10-22·23)</small></td></tr><tr><td>2026-11 초</td><td>덕산네오룩스 3Q26 실적</td><td><a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-dnl-beat" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">컨센 하회</a></td><td>4Q 마진 하락 예고</td><td><small>(삼성, 2026-11-09)</small></td></tr></tbody></table></div>
+<p></p>
+<ul>
+<li>LGD 콜별 <span class="gl" tabindex="0" data-gl="패널 매출 ÷ 출하 면적($/㎡)">면적당 판가</span> → <a href="../디스플레이/02_디스플레이_수요와전방#02-lgd-guide" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">회사 발표 면적·판가</a></li>
+<li>4Q25 일회성 제외 이익 → <a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-4q25-detail" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">일회성 비용 하우스별</a> · 2Q26 상반기 흑자 → <a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-q12-season" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">계절성 판정</a></li>
+<li><span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> 인프라 투자 공시 규모 → <a href="../디스플레이/04_디스플레이_장비와증설#04-infra-1t" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">인프라 투자 공시</a></li>
+</ul>
+<h4 id="남은-일정">남은 일정<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#남은-일정" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-2026-next"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>2026-11 ⚠</td><td>국내 A6 2단계(잔여 7.5K) 양산</td><td>15K 풀가동</td><td>PC OEM 추가 수주</td><td>절반 가동 지속</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-4Q</td><td>맥북 프로 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> 출시</td><td>8.6G 첫 IT 제품</td><td>예정대로 출시</td><td>연기</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2H26</td><td>아이패드 미니 OLED</td><td><span class="gl" tabindex="0" data-gl="발광층 1단 일반 구조">싱글 스택</span> <span class="gl" tabindex="0" data-gl="가격을 낮춘 하위 모델">보급형</span></td><td>출하 확대</td><td>가격 역풍</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-4Q</td><td>4Q <span class="gl" tabindex="0" data-gl="회사가 콜에서 낸 다음 분기 전망">가이던스</span> 달성</td><td>면적 +10% · <span class="gl" tabindex="0" data-gl="대당 평균 판매 단가 (Average Selling Price)">ASP</span> 초반↑</td><td>달성</td><td>생산 조정</td><td><small>(메리츠, 2026-10-22)</small></td></tr><tr><td>2026-4Q 중순~</td><td>북미 <span class="gl" tabindex="0" data-gl="쌓인 재고를 줄이려 주문을 줄임">재고조정</span>·<span class="gl" tabindex="0" data-gl="메모리 등 칩값 급등 → 세트 원가↑">칩플레이션</span></td><td>패널사 모바일 물량 조정</td><td>조정 제한적</td><td>칩플레이션 감산 확대</td><td><small>(신한 10-06 · 10-23)</small></td></tr><tr><td>2H26</td><td>광저우 추가 30K 감가 종료</td><td>대형 이익률</td><td>OPM 10%대 유지</td><td><span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span> 하락</td><td><small>(신한 02-26 · 키움 01-29)</small></td></tr><tr><td>2H26</td><td>중저가 Flexible 신규 패널</td><td>Rigid 공백 메움</td><td>소재 채택</td><td>출시 지연</td><td><small>(SK, 2026-02-12)</small></td></tr><tr><td>2026-12</td><td>中 B16 P1 양산(표)</td><td>IT·모바일 겸용</td><td>램프 지연</td><td>조기 고객 확대</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2026-12 <mark>🆕 신규 11/28</mark></td><td>세트·부품 연말 재고 소진</td><td>블프 등 프로모션</td><td>재고 감소</td><td>2027 발주 감소</td><td><small>(키움, 2026-11-26)</small></td></tr></tbody></table></div>
+<p></p>
+<p id="08-signal-note"><small>«좋은 신호»는 국내 패널·소재 기준. 中 8.6세대는 지연이 국내엔 좋은 신호</small></p>
+<h3 id="73-2027년">7.3 2027년<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#73-2027년" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-2027"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>2027-01 말</td><td>LGD 4Q26 콜</td><td>27 <span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span>(면적·판가는 모델 기준표)</td><td>3조대 · 증설 언급</td><td>2조 이하 유지</td><td><small>(SK 10-08 · 신한 10-23)</small></td></tr><tr><td>2027-03</td><td>中 B16 P2 양산</td><td>2단계 가동</td><td>지연</td><td>조기 양산</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>1H27</td><td>아이폰18 일반·Air2·18e</td><td>상반기 <span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span></td><td>1Q27 흑자</td><td>비수기 적자</td><td><small>(대신 04-08 · IBK 07-10)</small></td></tr><tr><td>1H27</td><td><span class="gl" tabindex="0" data-gl="접히지 않는 일반 막대형 폰">바 타입</span> 아이폰 <span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span></td><td>적용 모델</td><td>Air2 적용 확정</td><td>보류</td><td><small>(iM 03-24 · KIRS 03-13)</small></td></tr><tr><td>2027-04 하순 ⚠</td><td>1Q27 실적</td><td>상반기 흑자 유지</td><td>흑자</td><td>적자 회귀</td><td><small>(SK, 2026-10-08)</small></td></tr><tr><td>2027</td><td>아이패드 프로·에어 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span></td><td>CoE 적용 IT</td><td>출시</td><td>연기</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2027</td><td>맥북 OLED 확판</td><td>에어 OLED 확정 여부</td><td>에어 OLED 확정</td><td>출시 연기</td><td><small>(02 ⑦ 기준, 원 표 출처 없음)</small></td></tr><tr><td>2027</td><td>LGD 투자 재검토</td><td>응용·가격·캐파</td><td>신규 투자</td><td>보류 연장</td><td><small>(SK, 2026-10-08)</small></td></tr><tr><td>2027</td><td>대형 45K <span class="gl" tabindex="0" data-gl="지어 놓고 쉬는 생산 라인">유휴 라인</span></td><td>재가동 발표</td><td>재가동</td><td>가동률 정체</td><td><small>(신한 10-23 · 메리츠 10-22)</small></td></tr><tr><td>2027</td><td>중저가 Flexible 효과</td><td>Rigid 공백 만회</td><td>中향 소재 회복</td><td>계속 감소</td><td><small>(IBK, 2026-02-04)</small></td></tr><tr><td>2027</td><td><span class="gl" tabindex="0" data-gl="빛을 흡수하는 검은 격벽, CoE 필수 (Pixel Define Layer)">Black PDL</span> 바 타입 본격</td><td>북미 바 타입 채택</td><td>확대</td><td>연기</td><td><small>(현대차, 2025-12-23)</small></td></tr><tr><td>2H27</td><td><span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 아이폰 2<span class="gl" tabindex="0" data-gl="원장 크기 등급">세대</span></td><td>생산 계획</td><td>1,200만↑</td><td>1년차 수준</td><td><small>(키움 25-11-25 · 대신 04-08)</small></td></tr><tr><td>2027 <mark>🆕 신규 11/28</mark></td><td>폴더블 전체 출하</td><td>아이폰 듀오·신모델</td><td>3,400만↑</td><td>2,200만 수준</td><td><small>(키움, 2026-11-26)</small></td></tr><tr><td>2027 <mark>🆕 신규 11/28</mark></td><td>빅테크 4사 스마트글래스</td><td>메타 Orion 출시</td><td>출시·흥행</td><td>연기</td><td><small>(키움, 2026-11-26)</small></td></tr><tr><td>2027-11</td><td>中 V5 <span class="gl" tabindex="0" data-gl="전면 증착 후 사진 식각으로 화소 형성">ViP</span> 양산</td><td>8세대 ViP 첫 양산</td><td><span class="gl" tabindex="0" data-gl="투입 대비 양품 비율">수율</span> 난항</td><td>양산 성공</td><td><small>(신한, 2026-02-26)</small></td></tr></tbody></table></div>
+<p></p>
+<p id="08-2027-note"><small>1Q27 실적 날짜는 2026년 4월 콜(04-23) 패턴의 추정 ⚠. 中 B16 가동은 IT OLED 판가를 거쳐 LGD 투자 재검토에 이어짐</small></p>
+<h4 id="기술-판정-기준">기술 판정 기준<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#기술-판정-기준" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-tech-track"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>2026~27</td><td>SDC A6 8.6G <span class="gl" tabindex="0" data-gl="투입 대비 양품 비율">수율</span></td><td>수율·<span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span></td><td>70%↑ 조기 도달</td><td>가동률 저조</td><td><small>(03 ⑦ 기준)</small></td></tr><tr><td>2027</td><td>아이폰18 <span class="gl" tabindex="0" data-gl="고이동도 산화물을 더한 LTPO (Low-Temperature Polycrystalline Oxide · High Mobility Oxide)">LTPO+</span> 공급사</td><td>패널 공급사 구성</td><td>한국 2사 독점</td><td>BOE 진입</td><td><small>(03 ⑦ 기준)</small></td></tr><tr><td>2027</td><td><span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 패널 점유</td><td>SDC 점유율</td><td>SDC 50%↑</td><td>중국 재잠식</td><td><small>(03 ⑦ 기준)</small></td></tr></tbody></table></div>
+<p></p>
+<blockquote class="callout info is-collapsible is-collapsed" data-callout="info" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>자료·설명</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<p><small>03 ⑦ 트래킹 표에서 옮김(원 표에 행별 출처 없음). B16 P2·바 타입 CoE·FLiPP·ViP/잉크젯은 위 2027년 표와 2028년 이후 표에 있음</small></p>
+</div></blockquote>
+<h4 id="장비증설">장비·증설<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#장비증설" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-equip-2027"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>2027</td><td>중국 8.6G 장비 발주</td><td>후속 팹 발주</td><td>Visionox P2·Tianma 발주</td><td><span class="gl" tabindex="0" data-gl="중국 지방정부의 투자 지원">보조금</span> 축소로 보류</td><td><small>(신한, 2026-02-26)</small></td></tr></tbody></table></div>
+<p></p>
+<blockquote class="callout info is-collapsible is-collapsed" data-callout="info" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>자료·설명</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<p><small>국내 SDC A6 잔여 7.5K 가동(PC OEM 추가 수주 여부)은 2026년 남은 일정의 «A6 2단계» 행과 같은 사실 → 시점 갈림(2026-11 vs 2027 상반기)은 「하우스마다 일정이 갈리는 항목」. 04 ⑦ 일정 출처: 신한(02-26) p.83, SK(10-08), 키움(10-26)</small></p>
+</div></blockquote>
+<h4 id="소재">소재<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#소재" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-mat-watch"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>좋은 신호</th><th>나쁜 신호</th><th>출처</th></tr></thead><tbody><tr><td>2027</td><td>삼성 <span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> <span class="gl" tabindex="0" data-gl="투명 폴리이미드 필름 커버 (Colorless Polyimide)">CPI</span> 채택</td><td>커버 소재 구성</td><td><span class="gl" tabindex="0" data-gl="30~100㎛ 초박형 강화유리 커버 (Ultra-Thin Glass)">UTG</span>+CPI 표준화</td><td>PET 유지</td><td><small>(05 ⑦ 기준)</small></td></tr><tr><td>2027</td><td>중국 소재 RGB 침투</td><td>중국 소재 점유</td><td>점유율 정체</td><td>BOE 외 확산</td><td><small>(05 ⑦ 기준)</small></td></tr><tr><td>수시</td><td><span class="gl" tabindex="0" data-gl="마지막 남은 인광 색">청색 인광</span> 양산 시점</td><td>상용화 일정</td><td>고객사 채택</td><td>추가 지연</td><td><small>(05 ⑦ 기준)</small></td></tr></tbody></table></div>
+<p></p>
+<blockquote class="callout info is-collapsible is-collapsed" data-callout="info" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>자료·설명</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<p><small>05 ⑦ 트래킹 중 08에 없던 행(원 표에 행별 출처 없음). 2026-4Q 패널사 모바일 물량 조정은 2026년 남은 일정의 재고조정 행에 합침, 바 타입 아이폰 CoE·Black PDL은 위 2027년 표, A6 풀가동은 2026년 남은 일정</small></p>
+</div></blockquote>
+<h4 id="모델-base-판정-기준">모델 Base 판정 기준<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#모델-base-판정-기준" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-model-check"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>Base 유지</th><th>Bear 신호</th><th>출처</th></tr></thead><tbody><tr><td>2027-01 말(1월 말)</td><td>LGD 4Q26 콜</td><td>4Q26 면적·판가</td><td>면적 +8%·판가 보합</td><td>판가 −3% 이하</td><td><small>(06 모델)</small></td></tr><tr><td>2027-01 말(1월 말)</td><td>LGD 4Q26 콜</td><td>2027 <span class="gl" tabindex="0" data-gl="회사가 콜에서 낸 다음 분기 전망">가이던스</span></td><td>면적 −6% 안팎</td><td>면적 −8% 이하</td><td><small>(06 모델)</small></td></tr><tr><td>분기</td><td>스마트폰 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> <span class="gl" tabindex="0" data-gl="대당 평균 판매 단가 (Average Selling Price)">ASP</span></td><td>연간 ASP 변화</td><td>연 −7% 안팎</td><td>−10% 이하</td><td><small>(06 모델)</small></td></tr><tr><td>상반기</td><td><span class="gl" tabindex="0" data-gl="IT OLED 전용 신규 원장">8.6세대</span> <span class="gl" tabindex="0" data-gl="태블릿·노트북·모니터용 OLED (Information Technology · Organic Light-Emitting Diode)">IT OLED</span> 가동</td><td>노트북 OLED 출하</td><td>노트북 OLED 증가</td><td>출하 연기</td><td><small>(06 모델)</small></td></tr><tr><td>3·9월</td><td><span class="gl" tabindex="0" data-gl="하우스가 인용하는 시장조사 원자료">Omdia</span> 전망 갱신</td><td>2027F 전망치</td><td>2027F 855백만개</td><td>하향</td><td><small>(06 모델)</small></td></tr></tbody></table></div>
+<p></p>
+<blockquote class="callout info is-collapsible is-collapsed" data-callout="info" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>자료·설명</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<p><small>06 시장규모모델 ⑦에서 옮김(자체 모델 기준). 원/달러 기준(1,350원대 이상 / 1,300원대)은 반복 일정 표에 합침. 4Q26 면적 기준 +8%는 회사 가이던스(+10%, 2026년 남은 일정 표)보다 낮게 잡은 모델 값 ⚠ 기준 차이</small></p>
+</div></blockquote>
+<h3 id="74-2028년-이후">7.4 2028년 이후<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#74-2028년-이후" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-2028"><thead><tr><th>날짜</th><th>이벤트</th><th>확인할 것</th><th>출처</th></tr></thead><tbody><tr><td>2028-05</td><td>中 T8 <span class="gl" tabindex="0" data-gl="유기물 용액을 프린터처럼 찍음 (Inkjet Printing)">잉크젯</span> 양산</td><td>잉크젯 대형 첫 양산</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2028</td><td>맥북 에어 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> · 아이패드 <span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span></td><td><span class="gl" tabindex="0" data-gl="태블릿·노트북·모니터용 OLED (Information Technology · Organic Light-Emitting Diode)">IT OLED</span> 2차 확산</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2028~</td><td>LGD <span class="gl" tabindex="0" data-gl="금속 마스크 없이 RGB를 패터닝">FLiPP</span> 도입</td><td>고객·캐파 공시</td><td><small>(키움, 2026-10-26)</small></td></tr><tr><td>2028~</td><td>LGD 폴더블 양산</td><td>SDC 독점 해소</td><td><small>(키움, 2025-11-25)</small></td></tr><tr><td>2028</td><td>세트 1위 업체 스마트글래스</td><td><span class="gl" tabindex="0" data-gl="실리콘 웨이퍼 위 초소형 OLED (Organic Light-Emitting Diode on Silicon)">OLEDoS</span> 수요</td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2028</td><td>OLED 모니터 확산</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-mon-chart" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">OLED 모니터 출하 전망</a></td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2029</td><td>IT OLED 확산</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-it-kpi" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">IT OLED 수요 전망</a></td><td><small>(신한, 2026-02-26)</small></td></tr><tr><td>2030</td><td><span class="gl" tabindex="0" data-gl="봉지 위 컬러필터로 편광판 대체">CoE</span> 패널 확산</td><td><a href="../디스플레이/05_디스플레이_부품소재#05-coe-growth" class="internal internal-link alias" data-slug="디스플레이/05_디스플레이_부품소재">CoE 출하 전망</a></td><td><small>(iM, 2026-03-09)</small></td></tr><tr><td>2030</td><td>폴더블 침투 확대</td><td><a href="../디스플레이/02_디스플레이_수요와전방#02-fold-2030" class="internal internal-link alias" data-slug="디스플레이/02_디스플레이_수요와전방">폴더블 침투율 전망</a></td><td><small>(신한, 2026-02-26)</small></td></tr></tbody></table></div>
+<p></p>
+<p id="08-oledos-note"><small>OLED 모니터 2028 = TrendForce 전망(신한 인용). OLEDoS = 실리콘 웨이퍼 위 OLED, XR 기기용 → <a href="../디스플레이/01_디스플레이_용어집" class="internal internal-link alias" data-slug="디스플레이/01_디스플레이_용어집">01_디스플레이_용어집</a></small></p>
+<hr/>
+<h2 id="하우스마다-일정이-갈리는-항목">하우스마다 일정이 갈리는 항목<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#하우스마다-일정이-갈리는-항목" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout abstract" data-callout="abstract"><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>갈린 일정 중 이미 판정 난 것은 «폴더블 아이폰 출시(9월)»와 «삼성디스플레이 A6 가동(2분기)» 둘. 남은 갈림은 중국 B16 양산 시점, 국내 A6 2단계 시점, LGD 투자 재개, Black PDL 바 타입 시점</p></div></div><div class="callout-content">
+<p id="08-split-sum"></p>
+</div></blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="08-split"><thead><tr><th>항목</th><th>쪽 A</th><th>쪽 B</th><th>결과·상태</th></tr></thead><tbody><tr><td><span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 아이폰 출시</td><td>26말~27초 <small>(키움 25-11-25)</small></td><td>9월 <small>(대신 04-08 · iM 05-13)</small></td><td>2026-09 출시</td></tr><tr><td>〃</td><td>4Q26 <small>(신한 02-26)</small></td><td>3Q26 어려움 <small>(외국계 25-10)</small></td><td>9월로 판정</td></tr><tr><td>국내 A6 1단계</td><td>2026-01 <small>(신한 표)</small></td><td>2분기 말 <small>(신한 본문)</small></td><td>2분기 가동</td></tr><tr><td>中 B16 1단계</td><td>2Q26 <small>(신한 본문)</small></td><td>2026-12 <small>(신한 표)</small></td><td>⚠ 미확인</td></tr><tr><td>국내 A6 2단계(잔여 7.5K)</td><td>2026-11 <small>(신한 02-26 표)</small></td><td>2027 상반기 <small>(04 ⑦ 트래킹)</small></td><td>⚠ 미확인</td></tr><tr><td><span class="gl" tabindex="0" data-gl="빛을 흡수하는 검은 격벽, CoE 필수 (Pixel Define Layer)">Black PDL</span> 본격</td><td>2027 <small>(현대차 25-12-23)</small></td><td>2026 3배 <small>(KIRS 03-13)</small></td><td>단위 차이</td></tr><tr><td>중저가 Flexible</td><td>3Q26 출시 <small>(SK 02-12)</small></td><td>2027 만회 <small>(IBK 02-04)</small></td><td>⚠ 결과 없음</td></tr><tr><td><span class="gl" tabindex="0" data-gl="감광성 폴리이미드(반도체 소재) (Photosensitive Polyimide)">PSPI</span> 인증</td><td>1분기 내 <small>(삼성 02-13)</small></td><td>상반기 <small>(KIRS 03-13)</small></td><td>⚠ 결과 없음</td></tr><tr><td>LGD 투자</td><td>27년 재개 <small>(SK 10-08)</small></td><td>27F 축소 <small>(현대차 01-29)</small></td><td>2027-01 판정</td></tr><tr><td><span class="gl" tabindex="0" data-gl="금속 마스크 없이 RGB를 패터닝">FLiPP</span> 양산</td><td>추가 검증 필요 <small>(메리츠 10-22)</small></td><td>2028 이후 <small>(키움 10-26)</small></td><td>미정</td></tr><tr><td>맥북 에어 <span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span></td><td>26~28 중 <small>(키움 25-11-25)</small></td><td>2028 <small>(신한 02-26)</small></td><td>미정</td></tr></tbody></table></div>
+<p></p>
+<ul>
+<li id="08-a6-split">A6 잔여 7.5K: 원문은 «올해 절반 7.5K 가동, 나머지는 추가 고객사와 향후 가동»뿐 <small>(현대차, 2026-02-12)</small> → «2027 상반기» 날짜 원문은 못 찾음 ⚠</li>
+<li id="08-src-mismatch">같은 리포트 안 본문·표 불일치(A6·B16)는 하우스 간 갈림이 아니라 원천 오류 가능성 → 다른 하우스 교차 확인 필요 ⚠</li>
+<li id="08-capex-split">LGD 2027 <span class="gl" tabindex="0" data-gl="설비 투자 금액 (Capital Expenditure)">CAPEX</span> 전망은 신한(증가) vs 현대차(축소)로 갈림 → <a href="../디스플레이/04_디스플레이_장비와증설#04-lgd-capex" class="internal internal-link alias" data-slug="디스플레이/04_디스플레이_장비와증설">CAPEX 추이</a>, 해석은 <a href="../디스플레이/07_디스플레이_하우스시각_변경이력#07-q6-split" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">투자 엇갈림</a></li>
+<li>하우스별 시각 이동의 맥락은 <a href="../디스플레이/07_디스플레이_하우스시각_변경이력" class="internal internal-link alias" data-slug="디스플레이/07_디스플레이_하우스시각_변경이력">07_디스플레이_하우스시각_변경이력</a></li>
+</ul>
+<hr/>
+<h2 id="변경-기록">변경 기록<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#변경-기록" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout quote is-collapsible is-collapsed" data-callout="quote" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>변경 기록 (바뀌기 전 값)</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>날짜</th><th>항목</th><th>이전</th><th>이후</th><th>하우스</th></tr></thead><tbody><tr><td>2026-12-01</td><td>패널사 표기</td><td>국내 2위 패널사·2위사</td><td>LGD</td><td>논리 검사</td></tr><tr><td>2026-12-01</td><td>소재사 표기</td><td><span class="gl" tabindex="0" data-gl="빛을 내는 유기 소재 묶음">발광재료</span>사</td><td>덕산네오룩스</td><td>논리 검사</td></tr><tr><td>2026-12-01</td><td><span class="gl" tabindex="0" data-gl="접히는 폰(북타입·클램셸)">폴더블</span> 패널 공급</td><td>1사 독점</td><td>SDC 독점</td><td>논리 검사</td></tr><tr><td>2026-12-01</td><td>갈림 판정 문구</td><td>국내 A6 가동</td><td>삼성디스플레이 A6 가동</td><td>논리 검사</td></tr></tbody></table></div>
+<p>추가된 일정</p>
+<ul>
+<li>2026-11-28: 연말 재고 소진(2026-12), 폴더블 3,400만·스마트글래스(2027) 추가 <small>(키움, 2026-11-26)</small></li>
+<li>2026-12-10: 02·03·04·05·06 노트 «⑦ 트래킹» 행을 모음 → 반복 일정(<span class="gl" tabindex="0" data-gl="캐파 중 실제 돌리는 비율">가동률</span>·<span class="gl" tabindex="0" data-gl="유기물이 스스로 빛나는 패널 (Organic Light-Emitting Diode)">OLED</span> 모니터·<span class="gl" tabindex="0" data-gl="패널 매출 ÷ 출하 면적($/㎡)">면적당 판가</span>), 2027년 기술·장비·소재·모델 판정 기준 표, A6 2단계 시점 갈림</li>
+</ul>
+</div></blockquote>
+<blockquote class="callout quote is-collapsible is-collapsed" data-callout="quote" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>출처 (펼쳐 보기)</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<blockquote class="callout quote is-collapsible is-collapsed" data-callout="quote" data-callout-fold><div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>출처</p></div><div class="fold-callout-icon callout-fold"></div></div><div class="callout-content">
+<small>
+<ul>
+<li>신한투자증권: 「OLED 초격차(Feat. 폴더블, IT OLED)」 섹터 리포트 2026-02-26(p.50·p.83·p.84), 패널사 2026-10-06 · 10-23, 소재사 2026-05-13 · 08-13</li>
+<li>키움증권: 「기판·MLCC·폴더블」 산업분석 2025-11-25, 패널사 2026-01-29 · 09-15 · 10-26, 소재사 2026-02-12, 「전기전자/디스플레이 2027 Outlook」 2026-11-26</li>
+<li>iM증권: 패널사 2026-01-29 · 07-23 · 09-20, 소재사 2025-11-13 · 2026-02-12 · 03-09 · 03-24 · 05-13</li>
+<li>IBK투자증권: 소재사 2025-11-24 · 2026-02-04 · 07-10, 패널사 2026-10-13</li>
+<li>대신증권: 「폴더블폰 AI 수혜 찾기」 2026-04-08, 패널사 2026-02-19 · 04-23</li>
+<li>메리츠증권: 패널사 실적 Q&amp;A 2026-04-23 · 07-22 · 10-22</li>
+<li>SK증권: 패널사 2026-07-23 · 10-08, 소재사 2026-02-12</li>
+<li>삼성증권: 패널사 2026-01-29, 소재사 2025-11-14 · 2026-02-13 · 11-09</li>
+<li>현대차증권: 소재사 2025-12-23 · 2026-02-12</li>
+<li>한국IR협의회(KIRS): 소재사 2026-03-13</li>
+<li>DB증권: 전기전자 4Q25 Preview 2026-01-19</li>
+</ul>
+</small>
+</div></blockquote>
+</div></blockquote>
+<h2 id="다음-갱신-때-확인할-것">다음 갱신 때 확인할 것<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#다음-갱신-때-확인할-것" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>맥북 프로 OLED·아이패드 미니 OLED 실제 출시일(2026-4Q 예상) ⚠</li>
+<li>中 B16 1단계 실제 양산 시점(위 갈림 표) ⚠</li>
+<li>국내 A6 가동률·2단계 풀가동 여부 ⚠</li>
+<li>2027 갤럭시 S 공개일·CoE 적용 범위(반복 일정 1~3월 ⚠ 확정)</li>
+<li>PSPI 인증·중저가 Flexible 소재 채택 결과</li>
+<li>LGD 2027 CAPEX 가이던스(2027-01 말) → 2027년 표 갱신</li>
+</ul>
+<blockquote>
+<p>한 줄: 디스플레이 일정은 «9월 아이폰 → 분기 콜 가이던스 → 중국 8.6세대 가동»의 세 박자로 돌고, 2027년은 여기에 «상반기 보급형 아이폰»이라는 네 번째 박자가 붙는지가 첫 시험</p>
+</blockquote></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar" data-sidebar-mode="fit"><div class="graph" data-quartz-plugin="graph" data-quartz-component="Graph"><h3>그래프 뷰</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc" data-quartz-plugin="table-of-contents" data-quartz-component="TableOfContents"><button type="button" class="toc-header" aria-controls="toc-194" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#디스플레이-트래킹-캘린더-2025년--2030년-무엇을-언제-확인하나" data-for="디스플레이-트래킹-캘린더-2025년--2030년-무엇을-언제-확인하나">디스플레이 트래킹 캘린더: 2025년 ~ 2030년, 무엇을 언제 확인하나</a></li><li class="depth-1"><a href="#한눈에-보기" data-for="한눈에-보기">한눈에 보기</a></li><li class="depth-1"><a href="#읽는-법관련-노트" data-for="읽는-법관련-노트">읽는 법·관련 노트</a></li><li class="depth-1"><a href="#반복-일정-주기를-먼저-외워-둘-것" data-for="반복-일정-주기를-먼저-외워-둘-것">반복 일정: 주기를 먼저 외워 둘 것</a></li><li class="depth-1"><a href="#한눈에-보는-일정" data-for="한눈에-보는-일정">한눈에 보는 일정</a></li><li class="depth-1"><a href="#-트래킹-포인트-상세-표" data-for="-트래킹-포인트-상세-표">⑦ 트래킹 포인트: 상세 표</a></li><li class="depth-1"><a href="#하우스마다-일정이-갈리는-항목" data-for="하우스마다-일정이-갈리는-항목">하우스마다 일정이 갈리는 항목</a></li><li class="depth-1"><a href="#변경-기록" data-for="변경-기록">변경 기록</a></li><li class="depth-1"><a href="#다음-갱신-때-확인할-것" data-for="다음-갱신-때-확인할-것">다음 갱신 때 확인할 것</a></li><li class="overflow-end"></li></ul></div><div class="backlinks" data-quartz-plugin="backlinks" data-quartz-component="Backlinks"><h3>백링크</h3><ul id="list-0" class="overflow"><li><a href="../디스플레이/00_디스플레이_index" class="internal">00_디스플레이_index</a></li><li><a href="../디스플레이/01_디스플레이_용어집" class="internal">01_디스플레이_용어집</a></li><li><a href="../디스플레이/02_디스플레이_수요와전방" class="internal">02_디스플레이_수요와전방</a></li><li><a href="../디스플레이/03_디스플레이_패널과기술" class="internal">03_디스플레이_패널과기술</a></li><li><a href="../디스플레이/04_디스플레이_장비와증설" class="internal">04_디스플레이_장비와증설</a></li><li><a href="../디스플레이/05_디스플레이_부품소재" class="internal">05_디스플레이_부품소재</a></li><li><a href="../디스플레이/06_디스플레이_시장규모모델" class="internal">06_디스플레이_시장규모모델</a></li><li><a href="../디스플레이/07_디스플레이_하우스시각_변경이력" class="internal">07_디스플레이_하우스시각_변경이력</a></li><li><a href="../디스플레이/설명서/디스플레이_설명서" class="internal">디스플레이 설명서</a></li><li><a href="../최근-갱신" class="internal">최근 갱신</a></li><li class="overflow-end"></li></ul></div></div><footer class data-quartz-plugin="footer" data-quartz-component="Footer"><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v5.1.0</a> © 2026</p><ul></ul></footer></div></div><script id="gl-tip-js">(function(){if(window.__glTip)return;window.__glTip=1;var tip,timer,cur;
+function box(){if(!tip||!document.body.contains(tip)){tip=document.createElement('div');tip.className='gl-tip';document.body.appendChild(tip);}return tip;}
+function show(el){var t=box();t.textContent=el.getAttribute('data-gl');t.style.display='block';var r=el.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight;
+var x=Math.min(Math.max(8,r.left),window.innerWidth-w-8);var y=r.bottom+6;if(y+h>window.innerHeight-8)y=r.top-h-6;t.style.left=x+'px';t.style.top=y+'px';cur=el;}
+function hide(){clearTimeout(timer);if(tip)tip.style.display='none';cur=null;}
+document.addEventListener('mouseover',function(e){var el=e.target.closest&&e.target.closest('.gl');if(!el)return;clearTimeout(timer);timer=setTimeout(function(){show(el);},700);});
+document.addEventListener('mouseout',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el)hide();});
+document.addEventListener('click',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el){if(cur===el)hide();else{clearTimeout(timer);show(el);}}else hide();});
+window.addEventListener('scroll',hide,true);document.addEventListener('nav',hide);})();</script><style id="cp-css">.cp-host{position:relative}.cp-btn{position:absolute;top:6px;right:6px;z-index:5;font:12px/1 -apple-system,sans-serif;padding:5px 9px;border-radius:6px;border:1px solid rgba(128,128,128,.45);background:rgba(255,255,255,.92);color:#222;cursor:pointer;opacity:.85}.cp-btn:hover{opacity:1}.cp-host>.expand-button{right:64px!important}.cp-btn.ok{background:#2b9348;color:#fff;border-color:#2b9348}</style>
+<script id="cp-js">(function(){if(window.__cpBtn)return;window.__cpBtn=1;
+function inlineStyles(src,dst){var a=src.querySelectorAll('*'),b=dst.querySelectorAll('*');var P=['fill','stroke','stroke-width','stroke-dasharray','opacity','fill-opacity','stroke-opacity','font-size','font-family','font-weight','marker-end','marker-start'];
+for(var i=0;i<a.length&&i<b.length;i++){var t=a[i].tagName.toLowerCase();if(t==='foreignobject'||a[i].closest('foreignObject'))continue;var cs=getComputedStyle(a[i]);var st='';P.forEach(function(k){var v=cs.getPropertyValue(k);if(v)st+=k+':'+v+';';});if(st)b[i].setAttribute('style',(b[i].getAttribute('style')||'')+';'+st);}}
+function fo2text(src,dst){var A=src.querySelectorAll('foreignObject'),B=dst.querySelectorAll('foreignObject');for(var i=0;i<A.length;i++){var fo=B[i];if(!fo)continue;var w=+fo.getAttribute('width')||0,h=+fo.getAttribute('height')||0,x=+fo.getAttribute('x')||0,y=+fo.getAttribute('y')||0;
+var el=A[i].querySelector('span,div,p')||A[i];var cs=getComputedStyle(el);var fs=parseFloat(cs.fontSize)||14;var tmp=document.createElement('div');tmp.innerHTML=A[i].innerHTML.replace(/<br\s*\/?>/gi,'\n').replace(/<\/(p|div)>/gi,'\n');var lines=(tmp.textContent||'').split(/\n+/).map(function(s){return s.trim()}).filter(Boolean);
+var NS='http://www.w3.org/2000/svg',t=document.createElementNS(NS,'text');t.setAttribute('text-anchor','middle');t.setAttribute('font-size',fs);t.setAttribute('font-family',cs.fontFamily);t.setAttribute('font-weight',cs.fontWeight);t.setAttribute('fill',(cs.color&&cs.color.indexOf('255, 255, 255')<0)?cs.color:'#222');
+var lh=fs*1.25,y0=y+h/2-(lines.length-1)*lh/2+fs*0.35;lines.forEach(function(L,k){var s=document.createElementNS(NS,'tspan');s.setAttribute('x',x+w/2);s.setAttribute('y',y0+k*lh);s.textContent=L;t.appendChild(s);});fo.parentNode.replaceChild(t,fo);}}
+function svgPng(svg){return new Promise(function(res,rej){var c=svg.cloneNode(true);inlineStyles(svg,c);fo2text(svg,c);var vb=(svg.getAttribute('viewBox')||'').split(/[ ,]+/).map(Number);var r=svg.getBoundingClientRect();var w=vb.length==4&&vb[2]?vb[2]:r.width,h=vb.length==4&&vb[3]?vb[3]:r.height;
+c.setAttribute('width',w);c.setAttribute('height',h);c.setAttribute('xmlns','http://www.w3.org/2000/svg');c.style.maxWidth='none';c.style.color='#222';
+var s=new XMLSerializer().serializeToString(c).replace(/currentColor/g,'#222');var img=new Image();
+img.onload=function(){var k=Math.max(2,Math.min(3,1600/w)),cv=document.createElement('canvas');cv.width=w*k;cv.height=h*k;var x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);try{cv.toBlob(function(b){b?res(b):rej()},'image/png');}catch(e){rej(e)}};
+img.onerror=rej;img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s);});}
+function imgPng(el){return new Promise(function(res,rej){var i=new Image();i.crossOrigin='anonymous';i.onload=function(){var cv=document.createElement('canvas');cv.width=i.naturalWidth;cv.height=i.naturalHeight;var x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(i,0,0);cv.toBlob(function(b){b?res(b):rej()},'image/png');};i.onerror=rej;i.src=el.currentSrc||el.src;});}
+function name(el){var t=(el.getAttribute('aria-label')||el.getAttribute('alt')||document.title||'chart').replace(/[\\/:*?"<>|]/g,'').slice(0,60);return t+'.png';}
+function done(b,txt){b.textContent=txt;b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok');},1600);}
+function copy(el,b){var p=el.tagName.toLowerCase()==='svg'?svgPng(el):imgPng(el);
+try{if(navigator.clipboard&&window.ClipboardItem){navigator.clipboard.write([new ClipboardItem({'image/png':p})]).then(function(){done(b,'복사됨');},function(){dl(p,el,b);});return;}}catch(e){}dl(p,el,b);}
+function dl(p,el,b){p.then(function(blob){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name(el);document.body.appendChild(a);a.click();a.remove();done(b,'저장됨');});}
+function add(host,el){if(host.querySelector(':scope > .cp-btn'))return;host.classList.add('cp-host');var b=document.createElement('button');b.type='button';b.className='cp-btn';b.textContent='복사';b.title='그래프를 이미지로 복사(블로그에 붙여넣기)';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();copy(el,b);});host.appendChild(b);}
+function scan(){var root=document.querySelector('article')||document;
+root.querySelectorAll('pre').forEach(function(p){var m=p.querySelector('code.mermaid svg');if(m){var cb=p.querySelector('.clipboard-button');if(cb)cb.style.display='none';add(p,m);}});
+root.querySelectorAll('figure.nchart-wrap').forEach(function(f){var s=f.querySelector('svg');if(s)add(f,s);});
+root.querySelectorAll('img').forEach(function(i){if(i.closest('.cp-host'))return;var w=i.naturalWidth||i.width;if(w&&w<120)return;var h=i.parentElement;if(h.tagName==='A')h=h.parentElement;
+var wrap=document.createElement('span');wrap.style.display='inline-block';wrap.style.position='relative';i.parentNode.insertBefore(wrap,i);wrap.appendChild(i);add(wrap,i);});}
+function later(){scan();setTimeout(scan,800);setTimeout(scan,2500);}document.addEventListener('nav',later);if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later);})();</script><style id="st-css">
+article.sortable{--st-up:#2f74c0;--st-dn:#e8590c;--st-dn-t:#c2410c}
+:root[saved-theme="dark"] article.sortable{--st-up:#5b9bd5;--st-dn:#f08c4a;--st-dn-t:#fb923c}
+article.sortable .table-container{overflow:visible;max-width:100%}
+article.sortable table{font-size:.84em;width:100%;table-layout:auto}
+article.sortable table td{min-width:0;white-space:nowrap;padding:.3rem .45rem;line-height:1.4;vertical-align:middle;font-variant-numeric:tabular-nums}
+article.sortable table td.st-wrap{white-space:normal}
+article.sortable table th{white-space:normal;padding:.42rem .5rem;vertical-align:bottom;font-size:.95em;line-height:1.3;min-width:0;cursor:pointer;user-select:none;position:sticky;top:0;z-index:2;background:var(--light);box-shadow:0 1px 0 var(--lightgray)}
+article.sortable table th:hover{color:var(--secondary)}
+article.sortable table th .st-ar{display:inline-block;margin-left:.15em;font-size:.8em;opacity:.45}
+article.sortable table th.st-on{color:var(--secondary)}
+article.sortable table th.st-on .st-ar{opacity:1}
+article.sortable table td:first-child{font-weight:400}
+article.sortable table td.st-name{font-weight:600}
+article.sortable table td small{color:var(--darkgray);font-weight:400;font-size:.8em;opacity:1;margin-left:.2em}
+article.sortable table td.st-bar{background-image:linear-gradient(var(--st-c,var(--st-up)),var(--st-c,var(--st-up)));background-repeat:no-repeat;background-size:calc((100% - 1rem) * var(--f,0)) 4px;background-position:.45rem calc(100% - 3px);padding-bottom:.45rem}
+article.sortable table.w-xs{font-size:.8em}
+article.sortable table.w-xs th[data-n="종목"]{width:34%}
+article.sortable table.w-xs th[data-n="단계"]{width:30%}
+article.sortable table.w-xs th[data-n="섹터"]{width:20%}
+article.sortable table th .st-short{display:none}
+article.sortable table.w-xs th .st-full{display:none}
+article.sortable table.w-xs th .st-short{display:inline}
+article.sortable table.w-xs td,article.sortable table.w-xs th{padding-left:.3rem;padding-right:.3rem}
+article.sortable table.w-xs td.st-name{white-space:normal;word-break:keep-all}
+article.sortable table.w-xs td.st-bar{background-position:.3rem calc(100% - 3px);background-size:calc((100% - .6rem) * var(--f,0)) 4px}
+article.sortable table td.st-bar.st-neg{--st-c:var(--st-dn)}
+article.sortable table td.st-down{color:var(--st-dn-t)}
+article.sortable table td.st-warn{color:var(--darkgray);font-size:.92em}
+article.sortable table.w-md .h-md,article.sortable table.w-sm .h-md,article.sortable table.w-sm .h-sm,
+article.sortable table.w-xs .h-md,article.sortable table.w-xs .h-sm,article.sortable table.w-xs .h-xs,
+article.sortable table.st-grouped .st-stage{display:none}
+article.sortable table tr.st-grp td{background:var(--light)!important;border-top:2px solid var(--lightgray);padding:.55rem .5rem .3rem;white-space:normal;font-weight:400;color:var(--darkgray)}
+article.sortable table tr.st-grp b{color:var(--dark);font-weight:750;margin-right:.6em;font-size:1.05em}
+article.sortable table tr.st-grp .st-gw{color:var(--st-dn-t);margin-left:.6em}
+article.sortable .st-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .6rem;margin:.6rem 0 -.3rem;font-size:.88em}
+article.sortable .st-tools button{font:inherit;padding:.25rem .7rem;border:1px solid var(--lightgray);border-radius:999px;background:transparent;color:var(--dark);cursor:pointer}
+article.sortable .st-tools button[aria-pressed="true"]{background:var(--secondary);border-color:var(--secondary);color:var(--light);font-weight:600}
+article.sortable .st-tools button:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
+article.sortable .st-tools span{color:var(--darkgray)}
+</style>
+<script id="st-js">(function(){if(window.__stSort)return;window.__stSort=1;
+function txt(c){return (c.textContent||'').replace(/[↕▲▼]/g,'').replace(/\s+/g,' ').trim();}
+function num(t){if(!t||/^[–—-]$/.test(t)||/적자|보류|흑자전환/.test(t))return null;
+var m=t.replace(/,/g,'').replace(/−/g,'-').match(/^([+-]?\d+(?:\.\d+)?)\s*(조|억|%|배)?/);if(!m)return undefined;var v=parseFloat(m[1]);if(m[2]==='조')v*=10000;return v;}
+function val(t,arrow){if(arrow&&t.indexOf('→')>=0)t=t.split('→').pop();return num(t);}
+function isNum(rows,i,ar){var n=0,t=0;rows.forEach(function(r){var c=r.cells[i];if(!c)return;var v=val(txt(c),ar);if(v===null)return;t++;if(v!==undefined)n++;});return t>0&&n/t>=0.6;}
+function dataRows(tb){return [].slice.call(tb.tBodies[0].rows).filter(function(r){return !r.classList.contains('st-grp');});}
+function clearHead(tb){[].forEach.call(tb.tHead.rows[0].cells,function(h){h.__dir=0;h.classList.remove('st-on');h.removeAttribute('aria-sort');var a=h.querySelector('.st-ar');if(a)a.textContent='↕';});}
+function setMode(tb,mode){var st=tb.__stg;if(!st)return;var tbody=tb.tBodies[0];
+[].slice.call(tbody.querySelectorAll('tr.st-grp')).forEach(function(r){r.remove();});
+st.btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===mode?'true':'false');});
+if(mode==='grp'){clearHead(tb);tb.classList.add('st-grouped');var rows=dataRows(tb).sort(function(a,b){return a.__o-b.__o;});var last=null;
+rows.forEach(function(r){var k=r.__g;if(k!==last){last=k;var g=st.grp[k];if(g)tbody.appendChild(g);}tbody.appendChild(r);});}
+else{tb.classList.remove('st-grouped');}
+fit(tb);}
+function sortBy(tb,i,th,forceDir){var tbody=tb.tBodies[0];if(!tbody)return;if(tb.__stg&&tb.classList.contains('st-grouped'))setMode(tb,'flat');
+var rows=dataRows(tb);var ar=th.__arrow;var numeric=isNum(rows,i,ar);var dir=forceDir||(th.__dir?-th.__dir:(numeric?-1:1));
+clearHead(tb);th.__dir=dir;th.classList.add('st-on');th.setAttribute('aria-sort',dir<0?'descending':'ascending');th.querySelector('.st-ar').textContent=dir<0?'▼':'▲';
+var key=rows.map(function(r){var s=r.cells[i]?txt(r.cells[i]):'';var v=numeric?val(s,ar):(s&&!/^[–—-]$/.test(s)&&!/적자|보류/.test(s)?s:null);if(v===undefined)v=null;return {r:r,v:v};});
+key.sort(function(a,b){if(a.v===null&&b.v===null)return a.r.__o-b.r.__o;if(a.v===null)return 1;if(b.v===null)return -1;
+var d=numeric?a.v-b.v:a.v.localeCompare(b.v,'ko');return d?d*dir:a.r.__o-b.r.__o;});
+key.forEach(function(k){tbody.appendChild(k.r);});fit(tb);}
+function box(tb){return tb.closest('.table-container')||tb.parentElement;}
+function fit(tb){var c=box(tb);if(!c||!c.clientWidth)return;var L=['w-md','w-sm','w-xs'];L.forEach(function(x){tb.classList.remove(x);});
+function span(){var v=[].filter.call(tb.tHead.rows[0].cells,function(h){return getComputedStyle(h).display!=='none';}).length;[].forEach.call(tb.querySelectorAll('tr.st-grp td'),function(td){td.colSpan=v;});}
+span();for(var k=0;k<L.length&&tb.scrollWidth>c.clientWidth+1;k++){if(k)tb.classList.remove(L[k-1]);tb.classList.add(L[k]);span();}}
+function stageInfo(art){var m={};art.querySelectorAll('table').forEach(function(tb){if(!tb.tHead)return;var h=[].map.call(tb.tHead.rows[0].cells,function(c){return c.dataset.n||txt(c);});
+if(h.indexOf('종목')>=0||h.indexOf('순위')<0||h.indexOf('단계')<0)return;var ix={};h.forEach(function(n,i){ix[n]=i;});
+dataRows(tb).forEach(function(r){var g=function(re){for(var n in ix)if(re.test(n))return txt(r.cells[ix[n]]);return '';};
+m[txt(r.cells[ix['단계']])]={rank:txt(r.cells[ix['순위']]),g1:g(/영업이익 증가율/),cnt:g(/회사 수/),w:g(/경고/),
+g2:(function(){var o='',k=0;for(var n in ix)if(/영업이익 증가율/.test(n)){k++;if(k===2)o=txt(r.cells[ix[n]]);}return o;})(),
+h1:(function(){for(var n in ix)if(/영업이익 증가율/.test(n))return n.replace('영업이익 증가율 ','');return '';})(),
+h2:(function(){var k=0;for(var n in ix)if(/영업이익 증가율/.test(n)){k++;if(k===2)return n.replace('영업이익 증가율 ','');}return '';})()};});});return m;}
+function init(){var art=document.querySelector('article.sortable');if(!art)return;var info=null;
+art.querySelectorAll('table').forEach(function(tb){if(tb.__st||!tb.tHead||!tb.tBodies[0])return;tb.__st=1;
+var hs=[].slice.call(tb.tHead.rows[0].cells);var names=hs.map(txt);hs.forEach(function(h,i){h.dataset.n=names[i];});var isCo=names.indexOf('종목')>=0;var rows=dataRows(tb);
+rows.forEach(function(r,k){r.__o=k;});
+hs.forEach(function(th,i){var n=names[i];var cls=[];
+if(/^영업이익 증가율/.test(n))cls.push('st-bar');
+if(/^매출|^POR 28E/.test(n))cls.push('h-md');
+if(/^시총$|→|^경고$|^회사 수$/.test(n))cls.push('h-sm');
+if(/3개월|^순위$/.test(n))cls.push('h-xs');
+if(isCo&&n==='단계')cls.push('st-stage','h-xs','st-wrap');
+if(n==='종목')cls.push('st-name');
+if(n==='단계'||n==='섹터')cls.push('st-wrap');
+var sm=/^영업이익 증가율 (\d+E)$/.exec(n);if(sm){th.innerHTML='<span class="st-full">'+th.innerHTML+'</span><span class="st-short">증가율 '+sm[1]+'</span>';}
+if(/^경고$/.test(n))cls.push('st-warn','st-wrap');
+th.__arrow=/→/.test(n);
+cls.forEach(function(x){if(x!=='st-bar'&&x!=='st-warn'&&x!=='st-name')th.classList.add(x);});
+rows.forEach(function(r){var c=r.cells[i];if(!c)return;cls.forEach(function(x){c.classList.add(x);});var s=txt(c);
+if(cls.indexOf('st-bar')>=0){var v=num(s);if(v!==null&&v!==undefined){c.style.setProperty('--f',Math.min(Math.abs(v),200)/200);if(v<0)c.classList.add('st-neg');}}
+if(/3개월/.test(n)){var v2=num(s);if(v2!==null&&v2!==undefined&&v2<0)c.classList.add('st-down');}});
+var a=document.createElement('span');a.className='st-ar';a.setAttribute('aria-hidden','true');a.textContent='↕';th.appendChild(a);
+th.title='눌러서 정렬 (다시 누르면 반대 순서)';th.tabIndex=0;
+th.addEventListener('click',function(){sortBy(tb,i,th);});th.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sortBy(tb,i,th);}});});
+if(isCo){var si=names.indexOf('단계');if(si<0)return;info=info||stageInfo(art);var grp={},n=names.length;
+rows.forEach(function(r){var lab=txt(r.cells[si]);var nm=lab.replace(/^\d+\.\s*/,'').replace(/^보류\s*·\s*/,'');r.__g=lab;
+if(!grp[lab]){var d=info[nm]||{};var tr=document.createElement('tr');tr.className='st-grp';var td=document.createElement('td');td.colSpan=n;
+var rk=/^\d+$/.test(d.rank||'')?d.rank+'위 ':(d.rank==='보류'?'보류 ':'');
+var b=document.createElement('b');b.textContent=rk+nm;td.appendChild(b);
+var sp=document.createElement('span');sp.textContent='영업이익 증가율 '+(d.h1||'')+' '+(d.g1||'–')+' · '+(d.h2||'')+' '+(d.g2||'–')+(d.cnt?' · 추정치 있는 회사 '+d.cnt:'');td.appendChild(sp);
+if(d.w){var w=document.createElement('span');w.className='st-gw';w.textContent=d.w;td.appendChild(w);}
+tr.appendChild(td);grp[lab]=tr;}});
+var tools=document.createElement('div');tools.className='st-tools';
+var b1=document.createElement('button');b1.type='button';b1.dataset.m='grp';b1.textContent='단계별로 묶기';
+var b2=document.createElement('button');b2.type='button';b2.dataset.m='flat';b2.textContent='섹터 전체 한 줄로';
+var hint=document.createElement('span');hint.textContent='표 머리를 누르면 그 칸 순서로 섹터 전체를 줄 세움';
+tools.appendChild(b1);tools.appendChild(b2);tools.appendChild(hint);var c=box(tb);c.parentNode.insertBefore(tools,c);
+tb.__stg={grp:grp,btns:[b1,b2]};
+b1.addEventListener('click',function(){setMode(tb,'grp');});
+b2.addEventListener('click',function(){var k=-1;names.forEach(function(x,j){if(k<0&&/^영업이익 증가율/.test(x))k=j;});setMode(tb,'flat');if(k>=0)sortBy(tb,k,hs[k],-1);});
+setMode(tb,'grp');}
+fit(tb);});}
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){document.querySelectorAll('article.sortable table').forEach(fit);},120);});
+function later(){init();setTimeout(init,600);}document.addEventListener('nav',later);if(document.readyState!=='loading')later();else document.addEventListener('DOMContentLoaded',later);})();</script></body><script src="../static/resource-after-e13fffa1.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-baba652b.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-b151bd49.js" type="module" data-persist="true"></script><script src="../postscript-e0150670.js" type="module" data-persist="true"></script></html>
